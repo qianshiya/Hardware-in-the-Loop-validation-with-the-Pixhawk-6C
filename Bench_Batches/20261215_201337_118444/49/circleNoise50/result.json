@@ -1,0 +1,20 @@
+{
+  "case": "circleNoise50",
+  "title": "Circle_Noisy_50pct",
+  "duration_s": 12,
+  "complete": false,
+  "port": "COM8",
+  "step_s": 0.0001,
+  "exchange_s": 0.05,
+  "display_lift_m": 0.0,
+  "plant_sha256": "b463e742ccd9289e4c6961d44d7ed7d1166270a8130901edb8513ade9d7b6f9f",
+  "firmware_module": "paper49 bench-v1",
+  "noise": true,
+  "perturbation": 0.5,
+  "external_sine": false,
+  "power_mu": 5,
+  "outer": 3,
+  "inner": 300,
+  "error": "RflySim3D closed unexpectedly.",
+  "wall_s": 3.0159999999959837
+}

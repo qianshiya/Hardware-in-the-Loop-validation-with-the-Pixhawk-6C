@@ -1,0 +1,3 @@
+﻿case_id,condition,module,controller,s,samples,method,bench_RMSE_m,true_RMSE_m,notes
+7,Inspection_Clean,paper49,FSMC-SCFO,60,600001,Integral RMSE,0.08619166153051833,0.08619166153051833,60s inspection
+8,Inspection_Noisy,paper49,FSMC-SCFO,60,600001,Integral RMSE,0.2717550176740713,0.12050511368415316,60s inspection

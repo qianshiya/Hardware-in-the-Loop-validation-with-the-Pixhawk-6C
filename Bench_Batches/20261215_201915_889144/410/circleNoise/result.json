@@ -1,0 +1,20 @@
+{
+  "mode": 2,
+  "case": "circleNoise",
+  "display": "FSMC-SCFO",
+  "board": "COM8",
+  "firmware": "paper410 v1",
+  "simulated_seconds": 100,
+  "dt": 0.0001,
+  "exchange_s": 0.1,
+  "plant_sha256": "84e05e6d767c32070485889dc9cbf4c8d174e3cb1c66b2e440905c1d87f3cb3d",
+  "complete": true,
+  "startup_restarts": 0,
+  "frames": 1000,
+  "observations_per_controller": 1000001,
+  "max_gap_m": 5.3302622845287456e-14,
+  "retries": 0,
+  "board_seconds": 872.502826,
+  "trace_sha256": "f2063b0de470b0f4c3f9d55f5c3328ec525c26e3345f21caa5bf0656c191d44c",
+  "wall_s": 1016.5780000000013
+}
