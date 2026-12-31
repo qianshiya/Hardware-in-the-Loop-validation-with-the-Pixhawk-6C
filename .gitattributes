@@ -1,0 +1,11 @@
+# Preserve original hashes and Windows command-file line endings.
+* -text
+*.png binary
+*.dll binary
+*.exe binary
+*.px4 binary
+*.whl binary
+*.slx binary
+*.pdf binary
+*.docx binary
+*.zip binary

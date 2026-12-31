@@ -1,0 +1,14 @@
+Start with Pixhawk6C_HIL_User_Guide.pdf or its editable Word edition.
+For the figure-by-figure walkthrough see Test_Cases_and_Paper_Figures.pdf.
+
+1. Open Portable and run Verify.cmd. StartPanel.cmd opens the English interface.
+2. Choose case 03 and Replay bundled data for a first demonstration. Replay requires no controller.
+3. To move the runtime to another PC, verify Portable.zip against Portable.zip.sha256, then extract it completely into a writable folder. Keep the same configured board for bench runs.
+4. Read Portable/Bundled_Runs/By_Duration/Summary.csv. Use Integrity.csv, Consistency.csv, Provenance.csv and Replay_Check.csv to audit the results.
+
+Version_Archive contains the 4.9 and 4.10 programs, source and firmware for reference. Use Portable for demonstrations. No reflashing is required.
+Build_Source contains C display plugins and a C++17 replay application. Use rebuild.ps1 for a separate build. Running the bundled application requires no compiler.
+Bench_Batches retains both acquisition batches. Case 06 in batch one ended before the first valid frame. The accepted 06 is the complete, independent second run.
+Run_Logs contains preflight and post-run checks, timing, captures and transfer checks. For standalone replay use Corrected_Short_Replay.log.
+Validation contains utilities and review captures. These are developer tools with external prerequisites.
+This is a non-real-time bench simulation of a virtual aircraft. Remove propellers, isolate motor power, use USB only and keep the controller disarmed.
