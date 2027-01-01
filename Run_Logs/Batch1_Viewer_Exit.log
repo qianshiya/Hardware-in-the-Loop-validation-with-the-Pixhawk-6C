@@ -1,0 +1,6 @@
+[2026.12.15-12.18.31:533][234]LogWindows: FPlatformMisc::RequestExit(0)
+[2026.12.15-12.18.31:533][234]LogWindows: FPlatformMisc::RequestExitWithStatus(0, 0)
+[2026.12.15-12.18.31:533][234]LogCore: Engine exit requested (reason: Win RequestExit)
+[2026.12.15-12.18.31:533][235]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.15-12.18.31:586][235]LogTemp: Closing and destroying socket...
+[2026.12.15-12.18.33:461][235]LogExit: Exiting.

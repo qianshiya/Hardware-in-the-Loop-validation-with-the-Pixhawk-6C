@@ -1,0 +1,610 @@
+USB COM8 PX4 quadrotor / HITL / Disarmed
+ver all
+HW arch: PX4_FMU_V6C
+HW type: V6C01
+HW version: 0x00000000
+HW revision: 0x00000001
+FW git-hash: 4e76601df940cd4313c3dc35fc916194fa4547d9
+FW version: 1.13.2 0 (17629696)
+FW git-branch: master
+OS: NuttX
+OS version: Release 10.1.0 (167837951)
+OS git-hash: 0000000000000000
+Build datetime: Dec 13 2026 16:59:05
+Build uri: localhost
+Build variant: default
+Toolchain: GNU GCC, 13.2.1 20231009
+PX4GUID: [device ID withheld]
+MCU: STM32H7[4|5]xxx, rev. V
+nsh> [K
+ls /fs/microsd
+/fs/microsd:
+ System Volume Information/
+ dataman
+ log/
+nsh> [K
+param show SYS_HITL
+Symbols: x = used, + = saved, * = unsaved
+x + SYS_HITL [591,1483] : 1
+
+ 610/1819 parameters used.
+nsh> [K
+param show SYS_AUTOSTART
+Symbols: x = used, + = saved, * = unsaved
+x + SYS_AUTOSTART [575,1467] : 1001
+
+ 610/1819 parameters used.
+nsh> [
+Kpaper49 status
+P49STATUS bench-v1 0
+nsh> [K
+paper410 status
+P410STATUS v1 0 -1
+nsh> [K
+Connection verified. Firmware and parameters were not changed.
+Output folder: Bench_Batches\20261215_201915_889144
+2026-12-15 20:19:27.212347 Starting case 6
+
+6/8 Circle_Noisy_50pct, duration 12 s. Waiting for the flight controller over USB.
+Simulation    1/12 s   x=   0.368   y=   1.008   z=  0.241 m
+Simulation    2/12 s   x=   0.736   y=   0.769   z=  0.286 m
+Simulation    3/12 s   x=   0.919   y=   0.360   z=  0.412 m
+Simulation    4/12 s   x=   0.970   y=  -0.051   z=  0.464 m
+Simulation    5/12 s   x=   0.874   y=  -0.448   z=  0.549 m
+Simulation    6/12 s   x=   0.605   y=  -0.809   z=  0.669 m
+Simulation    7/12 s   x=   0.380   y=  -0.898   z=  0.778 m
+Simulation    8/12 s   x=  -0.109   y=  -1.047   z=  0.883 m
+Simulation    9/12 s   x=  -0.470   y=  -0.924   z=  0.947 m
+Simulation   10/12 s   x=  -0.785   y=  -0.678   z=  1.066 m
+Simulation   11/12 s   x=  -0.991   y=  -0.340   z=  1.140 m
+Simulation   12/12 s   x=  -1.047   y=   0.041   z=  1.247 m
+Completed circleNoise50 3D RMSE over all steps: 0.303422198611458 m
+Verified: Circle_Noisy_50pct 240 3.552713678800501e-15
+2026-12-15 20:20:24.903907 Starting case 7
+
+7/8 Inspection_Clean, duration 60 s. Waiting for the flight controller over USB.
+Simulation    1/60 s   x=   0.000   y=   0.000   z=  0.481 m
+Simulation    2/60 s   x=   0.000   y=   0.000   z=  3.098 m
+Simulation    3/60 s   x=   0.000   y=   0.000   z=  6.866 m
+Simulation    4/60 s   x=   0.000   y=   0.000   z=  9.530 m
+Simulation    5/60 s   x=   0.000   y=   0.000   z= 10.041 m
+Simulation    6/60 s   x=   0.098   y=   0.000   z=  9.974 m
+Simulation    7/60 s   x=   0.821   y=   0.000   z=  9.998 m
+Simulation    8/60 s   x=   2.556   y=   0.000   z= 10.002 m
+Simulation    9/60 s   x=   5.437   y=   0.000   z= 10.002 m
+Simulation   10/60 s   x=   9.405   y=   0.000   z= 10.002 m
+Simulation   11/60 s   x=  14.257   y=   0.000   z= 10.002 m
+Simulation   12/60 s   x=  19.682   y=   0.000   z= 10.002 m
+Simulation   13/60 s   x=  25.306   y=   0.000   z= 10.002 m
+Simulation   14/60 s   x=  30.729   y=   0.000   z= 10.002 m
+Simulation   15/60 s   x=  35.582   y=   0.000   z= 10.002 m
+Simulation   16/60 s   x=  39.551   y=   0.000   z= 10.002 m
+Simulation   17/60 s   x=  42.432   y=   0.000   z= 10.002 m
+Simulation   18/60 s   x=  44.170   y=   0.000   z= 10.002 m
+Simulation   19/60 s   x=  44.901   y=   0.000   z= 10.002 m
+Simulation   20/60 s   x=  44.998   y=   0.000   z= 10.002 m
+Simulation   21/60 s   x=  45.046   y=   0.757   z= 10.001 m
+Simulation   22/60 s   x=  47.022   y=   4.239   z= 10.034 m
+Simulation   23/60 s   x=  52.863   y=   4.481   z=  9.976 m
+Simulation   24/60 s   x=  55.105   y=   0.753   z= 10.021 m
+Simulation   25/60 s   x=  54.951   y=  -0.102   z=  9.993 m
+Simulation   26/60 s   x=  55.092   y=   0.038   z= 10.002 m
+Simulation   27/60 s   x=  55.818   y=   0.002   z= 10.000 m
+Simulation   28/60 s   x=  57.555   y=  -0.000   z=  9.999 m
+Simulation   29/60 s   x=  60.436   y=   0.004   z= 10.001 m
+Simulation   30/60 s   x=  64.404   y=   0.004   z= 10.001 m
+Simulation   31/60 s   x=  69.257   y=   0.001   z= 10.001 m
+Simulation   32/60 s   x=  74.682   y=  -0.004   z= 10.001 m
+Simulation   33/60 s   x=  80.306   y=  -0.002   z= 10.001 m
+Simulation   34/60 s   x=  85.729   y=  -0.002   z= 10.001 m
+Simulation   35/60 s   x=  90.582   y=   0.001   z= 10.001 m
+Simulation   36/60 s   x=  94.552   y=   0.005   z= 10.001 m
+Simulation   37/60 s   x=  97.433   y=   0.003   z= 10.001 m
+Simulation   38/60 s   x=  99.171   y=   0.002   z= 10.001 m
+Simulation   39/60 s   x=  99.902   y=   0.000   z= 10.001 m
+Simulation   40/60 s   x=  99.998   y=  -0.002   z= 10.001 m
+Simulation   41/60 s   x=  99.990   y=  -0.003   z= 10.001 m
+Simulation   42/60 s   x=  99.995   y=  -0.001   z= 10.001 m
+Simulation   43/60 s   x= 100.000   y=   0.002   z= 10.001 m
+Simulation   44/60 s   x= 100.004   y=   0.004   z= 10.001 m
+Simulation   45/60 s   x= 100.003   y=   0.001   z= 10.001 m
+Simulation   46/60 s   x=  99.797   y=   0.101   z=  9.976 m
+Simulation   47/60 s   x=  98.305   y=   0.833   z=  9.816 m
+Simulation   48/60 s   x=  94.669   y=   2.502   z=  9.432 m
+Simulation   49/60 s   x=  88.516   y=   4.983   z=  8.793 m
+Simulation   50/60 s   x=  79.817   y=   7.792   z=  7.911 m
+Simulation   51/60 s   x=  68.912   y=  10.243   z=  6.831 m
+Simulation   52/60 s   x=  56.495   y=  11.674   z=  5.625 m
+Simulation   53/60 s   x=  43.538   y=  11.676   z=  4.375 m
+Simulation   54/60 s   x=  31.120   y=  10.248   z=  3.173 m
+Simulation   55/60 s   x=  20.212   y=   7.796   z=  2.092 m
+Simulation   56/60 s   x=  11.509   y=   4.987   z=  1.211 m
+Simulation   57/60 s   x=   5.354   y=   2.507   z=  0.571 m
+Simulation   58/60 s   x=   1.717   y=   0.837   z=  0.185 m
+Simulation   59/60 s   x=   0.205   y=   0.097   z=  0.022 m
+Simulation   60/60 s   x=   0.006   y=  -0.000   z= -0.002 m
+Completed mission 3D RMSE over all steps: 0.0861916615305184 m
+Verified: Inspection_Clean 1200 2.984279490192421e-13
+2026-12-15 20:24:13.047582 Starting case 8
+
+8/8 Inspection_Noisy, duration 60 s. Waiting for the flight controller over USB.
+Simulation    1/60 s   x=  -0.030   y=  -0.027   z=  0.609 m
+Simulation    2/60 s   x=   0.019   y=   0.022   z=  3.188 m
+Simulation    3/60 s   x=  -0.021   y=  -0.020   z=  6.983 m
+Simulation    4/60 s   x=  -0.039   y=  -0.038   z=  9.610 m
+Simulation    5/60 s   x=  -0.060   y=  -0.058   z= 10.045 m
+Simulation    6/60 s   x=   0.026   y=  -0.077   z= 10.062 m
+Simulation    7/60 s   x=   0.864   y=   0.039   z= 10.070 m
+Simulation    8/60 s   x=   2.515   y=  -0.059   z= 10.084 m
+Simulation    9/60 s   x=   5.411   y=  -0.033   z= 10.040 m
+Simulation   10/60 s   x=   9.380   y=  -0.033   z= 10.065 m
+Simulation   11/60 s   x=  14.227   y=  -0.037   z= 10.040 m
+Simulation   12/60 s   x=  19.636   y=  -0.050   z= 10.041 m
+Simulation   13/60 s   x=  25.310   y=   0.006   z= 10.035 m
+Simulation   14/60 s   x=  30.700   y=  -0.028   z= 10.067 m
+Simulation   15/60 s   x=  35.644   y=   0.062   z= 10.073 m
+Simulation   16/60 s   x=  39.470   y=  -0.066   z= 10.039 m
+Simulation   17/60 s   x=  42.489   y=   0.055   z= 10.081 m
+Simulation   18/60 s   x=  44.128   y=  -0.029   z= 10.040 m
+Simulation   19/60 s   x=  44.827   y=  -0.071   z= 10.005 m
+Simulation   20/60 s   x=  44.977   y=  -0.025   z= 10.059 m
+Simulation   21/60 s   x=  45.011   y=   0.766   z=  9.987 m
+Simulation   22/60 s   x=  47.050   y=   4.156   z= 10.075 m
+Simulation   23/60 s   x=  52.834   y=   4.477   z= 10.065 m
+Simulation   24/60 s   x=  55.095   y=   0.787   z= 10.163 m
+Simulation   25/60 s   x=  54.869   y=  -0.173   z=  9.920 m
+Simulation   26/60 s   x=  55.068   y=  -0.005   z= 10.140 m
+Simulation   27/60 s   x=  55.777   y=  -0.047   z= 10.032 m
+Simulation   28/60 s   x=  57.563   y=  -0.003   z= 10.084 m
+Simulation   29/60 s   x=  60.427   y=  -0.020   z= 10.045 m
+Simulation   30/60 s   x=  64.380   y=  -0.036   z= 10.047 m
+Simulation   31/60 s   x=  69.307   y=   0.051   z= 10.063 m
+Simulation   32/60 s   x=  74.611   y=  -0.073   z= 10.021 m
+Simulation   33/60 s   x=  80.294   y=  -0.012   z= 10.047 m
+Simulation   34/60 s   x=  85.735   y=   0.005   z= 10.032 m
+Simulation   35/60 s   x=  90.575   y=   0.003   z= 10.076 m
+Simulation   36/60 s   x=  94.509   y=  -0.035   z=  9.980 m
+Simulation   37/60 s   x=  97.395   y=  -0.037   z= 10.027 m
+Simulation   38/60 s   x=  99.178   y=   0.004   z= 10.055 m
+Simulation   39/60 s   x=  99.873   y=  -0.023   z= 10.045 m
+Simulation   40/60 s   x=  99.983   y=  -0.018   z= 10.025 m
+Simulation   41/60 s   x=  99.909   y=  -0.088   z= 10.002 m
+Simulation   42/60 s   x= 100.025   y=   0.022   z= 10.042 m
+Simulation   43/60 s   x=  99.984   y=  -0.013   z= 10.012 m
+Simulation   44/60 s   x= 100.007   y=   0.004   z= 10.110 m
+Simulation   45/60 s   x=  99.950   y=  -0.054   z=  9.984 m
+Simulation   46/60 s   x=  99.829   y=   0.129   z= 10.058 m
+Simulation   47/60 s   x=  98.290   y=   0.849   z=  9.917 m
+Simulation   48/60 s   x=  94.647   y=   2.505   z=  9.503 m
+Simulation   49/60 s   x=  88.579   y=   5.062   z=  8.847 m
+Simulation   50/60 s   x=  79.757   y=   7.746   z=  7.952 m
+Simulation   51/60 s   x=  68.893   y=  10.219   z=  6.873 m
+Simulation   52/60 s   x=  56.539   y=  11.708   z=  5.693 m
+Simulation   53/60 s   x=  43.552   y=  11.677   z=  4.494 m
+Simulation   54/60 s   x=  31.088   y=  10.203   z=  3.210 m
+Simulation   55/60 s   x=  20.250   y=   7.823   z=  2.120 m
+Simulation   56/60 s   x=  11.453   y=   4.911   z=  1.259 m
+Simulation   57/60 s   x=   5.302   y=   2.433   z=  0.554 m
+Simulation   58/60 s   x=   1.676   y=   0.787   z=  0.240 m
+Simulation   59/60 s   x=   0.135   y=   0.021   z=  0.057 m
+Simulation   60/60 s   x=  -0.004   y=  -0.002   z= -0.042 m
+Completed missionNoise 3D RMSE over all steps: 0.2717550176740716 m
+Verified: Inspection_Noisy 1200 2.7000623958883807e-13
+2026-12-15 20:28:28.648734 Starting case 9
+Starting Nominal clean ['FSMC-SCFO', 'PID', 'ADRC', 'SMC'] Displayed controller: FSMC-SCFO
+circle   0.1/100 s   Z=0.0129 m   elapsed 5.0 s   retries 0
+circle   1.0/100 s   Z=0.0946 m   elapsed 14.0 s   retries 0
+circle   2.0/100 s   Z=0.2043 m   elapsed 23.8 s   retries 0
+circle   3.0/100 s   Z=0.3002 m   elapsed 33.5 s   retries 0
+circle   4.0/100 s   Z=0.3963 m   elapsed 43.3 s   retries 0
+circle   5.0/100 s   Z=0.4973 m   elapsed 53.2 s   retries 0
+circle   6.0/100 s   Z=0.5976 m   elapsed 63.1 s   retries 0
+circle   7.0/100 s   Z=0.6978 m   elapsed 73.0 s   retries 0
+circle   8.0/100 s   Z=0.7979 m   elapsed 82.9 s   retries 0
+circle   9.0/100 s   Z=0.8980 m   elapsed 92.7 s   retries 0
+circle   10.0/100 s   Z=0.9981 m   elapsed 102.6 s   retries 0
+circle   11.0/100 s   Z=1.0981 m   elapsed 112.5 s   retries 0
+circle   12.0/100 s   Z=1.1982 m   elapsed 122.4 s   retries 0
+circle   13.0/100 s   Z=1.2982 m   elapsed 132.3 s   retries 0
+circle   14.0/100 s   Z=1.3983 m   elapsed 142.2 s   retries 0
+circle   15.0/100 s   Z=1.4983 m   elapsed 152.1 s   retries 0
+circle   16.0/100 s   Z=1.5983 m   elapsed 162.0 s   retries 0
+circle   17.0/100 s   Z=1.6983 m   elapsed 171.9 s   retries 0
+circle   18.0/100 s   Z=1.7984 m   elapsed 181.8 s   retries 0
+circle   19.0/100 s   Z=1.8984 m   elapsed 191.7 s   retries 0
+circle   20.0/100 s   Z=1.9984 m   elapsed 201.6 s   retries 0
+circle   21.0/100 s   Z=2.0984 m   elapsed 211.5 s   retries 0
+circle   22.0/100 s   Z=2.1984 m   elapsed 221.4 s   retries 0
+circle   23.0/100 s   Z=2.2985 m   elapsed 231.2 s   retries 0
+circle   24.0/100 s   Z=2.3985 m   elapsed 241.1 s   retries 0
+circle   25.0/100 s   Z=2.4985 m   elapsed 251.0 s   retries 0
+circle   26.0/100 s   Z=2.5985 m   elapsed 260.9 s   retries 0
+circle   27.0/100 s   Z=2.6985 m   elapsed 270.8 s   retries 0
+circle   28.0/100 s   Z=2.7985 m   elapsed 280.7 s   retries 0
+circle   29.0/100 s   Z=2.8985 m   elapsed 290.6 s   retries 0
+circle   30.0/100 s   Z=2.9985 m   elapsed 300.5 s   retries 0
+circle   31.0/100 s   Z=3.0986 m   elapsed 310.3 s   retries 0
+circle   32.0/100 s   Z=3.1986 m   elapsed 320.2 s   retries 0
+circle   33.0/100 s   Z=3.2986 m   elapsed 330.1 s   retries 0
+circle   34.0/100 s   Z=3.3986 m   elapsed 340.0 s   retries 0
+circle   35.0/100 s   Z=3.4986 m   elapsed 349.9 s   retries 0
+circle   36.0/100 s   Z=3.5986 m   elapsed 359.8 s   retries 0
+circle   37.0/100 s   Z=3.6986 m   elapsed 369.7 s   retries 0
+circle   38.0/100 s   Z=3.7986 m   elapsed 379.6 s   retries 0
+circle   39.0/100 s   Z=3.8986 m   elapsed 389.5 s   retries 0
+circle   40.0/100 s   Z=3.9986 m   elapsed 399.4 s   retries 0
+circle   41.0/100 s   Z=4.0986 m   elapsed 409.2 s   retries 0
+circle   42.0/100 s   Z=4.1987 m   elapsed 419.1 s   retries 0
+circle   43.0/100 s   Z=4.2987 m   elapsed 429.0 s   retries 0
+circle   44.0/100 s   Z=4.3987 m   elapsed 438.9 s   retries 0
+circle   45.0/100 s   Z=4.4987 m   elapsed 448.8 s   retries 0
+circle   46.0/100 s   Z=4.5987 m   elapsed 458.7 s   retries 0
+circle   47.0/100 s   Z=4.6987 m   elapsed 468.6 s   retries 0
+circle   48.0/100 s   Z=4.7987 m   elapsed 478.5 s   retries 0
+circle   49.0/100 s   Z=4.8987 m   elapsed 488.4 s   retries 0
+circle   50.0/100 s   Z=4.9987 m   elapsed 498.3 s   retries 0
+circle   51.0/100 s   Z=5.0987 m   elapsed 508.2 s   retries 0
+circle   52.0/100 s   Z=5.1987 m   elapsed 518.1 s   retries 0
+circle   53.0/100 s   Z=5.2987 m   elapsed 528.0 s   retries 0
+circle   54.0/100 s   Z=5.3987 m   elapsed 537.8 s   retries 0
+circle   55.0/100 s   Z=5.4987 m   elapsed 547.7 s   retries 0
+circle   56.0/100 s   Z=5.5987 m   elapsed 557.6 s   retries 0
+circle   57.0/100 s   Z=5.6987 m   elapsed 567.5 s   retries 0
+circle   58.0/100 s   Z=5.7988 m   elapsed 577.4 s   retries 0
+circle   59.0/100 s   Z=5.8987 m   elapsed 587.3 s   retries 0
+circle   60.0/100 s   Z=5.9987 m   elapsed 597.2 s   retries 0
+circle   61.0/100 s   Z=6.0988 m   elapsed 607.1 s   retries 0
+circle   62.0/100 s   Z=6.1988 m   elapsed 617.0 s   retries 0
+circle   63.0/100 s   Z=6.2988 m   elapsed 626.9 s   retries 0
+circle   64.0/100 s   Z=6.3988 m   elapsed 636.8 s   retries 0
+circle   65.0/100 s   Z=6.4988 m   elapsed 646.7 s   retries 0
+circle   66.0/100 s   Z=6.5988 m   elapsed 656.6 s   retries 0
+circle   67.0/100 s   Z=6.6988 m   elapsed 666.5 s   retries 0
+circle   68.0/100 s   Z=6.7988 m   elapsed 676.4 s   retries 0
+circle   69.0/100 s   Z=6.8988 m   elapsed 686.3 s   retries 0
+circle   70.0/100 s   Z=6.9988 m   elapsed 696.2 s   retries 0
+circle   71.0/100 s   Z=7.0988 m   elapsed 706.0 s   retries 0
+circle   72.0/100 s   Z=7.1988 m   elapsed 715.9 s   retries 0
+circle   73.0/100 s   Z=7.2988 m   elapsed 725.8 s   retries 0
+circle   74.0/100 s   Z=7.3988 m   elapsed 735.7 s   retries 0
+circle   75.0/100 s   Z=7.4988 m   elapsed 745.6 s   retries 0
+circle   76.0/100 s   Z=7.5988 m   elapsed 755.5 s   retries 0
+circle   77.0/100 s   Z=7.6988 m   elapsed 765.3 s   retries 0
+circle   78.0/100 s   Z=7.7988 m   elapsed 775.2 s   retries 0
+circle   79.0/100 s   Z=7.8988 m   elapsed 785.1 s   retries 0
+circle   80.0/100 s   Z=7.9988 m   elapsed 795.0 s   retries 0
+circle   81.0/100 s   Z=8.0988 m   elapsed 804.9 s   retries 0
+circle   82.0/100 s   Z=8.1988 m   elapsed 814.8 s   retries 0
+circle   83.0/100 s   Z=8.2988 m   elapsed 824.7 s   retries 0
+circle   84.0/100 s   Z=8.3988 m   elapsed 834.5 s   retries 0
+circle   85.0/100 s   Z=8.4988 m   elapsed 844.4 s   retries 0
+circle   86.0/100 s   Z=8.5988 m   elapsed 854.3 s   retries 0
+circle   87.0/100 s   Z=8.6988 m   elapsed 864.2 s   retries 0
+circle   88.0/100 s   Z=8.7988 m   elapsed 874.1 s   retries 0
+circle   89.0/100 s   Z=8.8989 m   elapsed 884.0 s   retries 0
+circle   90.0/100 s   Z=8.9989 m   elapsed 893.9 s   retries 0
+circle   91.0/100 s   Z=9.0989 m   elapsed 903.8 s   retries 0
+circle   92.0/100 s   Z=9.1989 m   elapsed 913.6 s   retries 0
+circle   93.0/100 s   Z=9.2989 m   elapsed 923.5 s   retries 0
+circle   94.0/100 s   Z=9.3989 m   elapsed 933.4 s   retries 0
+circle   95.0/100 s   Z=9.4989 m   elapsed 943.3 s   retries 0
+circle   96.0/100 s   Z=9.5989 m   elapsed 953.2 s   retries 0
+circle   97.0/100 s   Z=9.6989 m   elapsed 963.1 s   retries 0
+circle   98.0/100 s   Z=9.7989 m   elapsed 973.0 s   retries 0
+circle   99.0/100 s   Z=9.8989 m   elapsed 982.9 s   retries 0
+circle   100.0/100 s   Z=9.9989 m   elapsed 992.8 s   retries 0
+Verified: circle 7.105427357601002e-14
+2026-12-15 20:45:07.272039 Starting case 10
+Starting 50% perturbation clean ['FSMC-SCFO', 'PID', 'ADRC', 'SMC'] Displayed controller: FSMC-SCFO
+circle50   0.1/100 s   Z=0.0145 m   elapsed 5.0 s   retries 0
+circle50   1.0/100 s   Z=0.0923 m   elapsed 13.9 s   retries 0
+circle50   2.0/100 s   Z=0.2045 m   elapsed 23.7 s   retries 0
+circle50   3.0/100 s   Z=0.3000 m   elapsed 33.5 s   retries 0
+circle50   4.0/100 s   Z=0.3963 m   elapsed 43.4 s   retries 0
+circle50   5.0/100 s   Z=0.4973 m   elapsed 53.2 s   retries 0
+circle50   6.0/100 s   Z=0.5976 m   elapsed 63.2 s   retries 0
+circle50   7.0/100 s   Z=0.6978 m   elapsed 73.0 s   retries 0
+circle50   8.0/100 s   Z=0.7979 m   elapsed 82.9 s   retries 0
+circle50   9.0/100 s   Z=0.8980 m   elapsed 92.8 s   retries 0
+circle50   10.0/100 s   Z=0.9981 m   elapsed 102.7 s   retries 0
+circle50   11.0/100 s   Z=1.0981 m   elapsed 112.6 s   retries 0
+circle50   12.0/100 s   Z=1.1982 m   elapsed 122.5 s   retries 0
+circle50   13.0/100 s   Z=1.2982 m   elapsed 132.4 s   retries 0
+circle50   14.0/100 s   Z=1.3983 m   elapsed 142.3 s   retries 0
+circle50   15.0/100 s   Z=1.4983 m   elapsed 152.2 s   retries 0
+circle50   16.0/100 s   Z=1.5983 m   elapsed 162.1 s   retries 0
+circle50   17.0/100 s   Z=1.6983 m   elapsed 171.9 s   retries 0
+circle50   18.0/100 s   Z=1.7984 m   elapsed 181.8 s   retries 0
+circle50   19.0/100 s   Z=1.8984 m   elapsed 191.7 s   retries 0
+circle50   20.0/100 s   Z=1.9984 m   elapsed 201.6 s   retries 0
+circle50   21.0/100 s   Z=2.0984 m   elapsed 211.5 s   retries 0
+circle50   22.0/100 s   Z=2.1984 m   elapsed 221.4 s   retries 0
+circle50   23.0/100 s   Z=2.2985 m   elapsed 231.3 s   retries 0
+circle50   24.0/100 s   Z=2.3985 m   elapsed 241.2 s   retries 0
+circle50   25.0/100 s   Z=2.4985 m   elapsed 251.0 s   retries 0
+circle50   26.0/100 s   Z=2.5985 m   elapsed 260.9 s   retries 0
+circle50   27.0/100 s   Z=2.6985 m   elapsed 270.8 s   retries 0
+circle50   28.0/100 s   Z=2.7985 m   elapsed 280.7 s   retries 0
+circle50   29.0/100 s   Z=2.8985 m   elapsed 290.6 s   retries 0
+circle50   30.0/100 s   Z=2.9985 m   elapsed 300.5 s   retries 0
+circle50   31.0/100 s   Z=3.0986 m   elapsed 310.4 s   retries 0
+circle50   32.0/100 s   Z=3.1986 m   elapsed 320.3 s   retries 0
+circle50   33.0/100 s   Z=3.2986 m   elapsed 330.2 s   retries 0
+circle50   34.0/100 s   Z=3.3986 m   elapsed 340.1 s   retries 0
+circle50   35.0/100 s   Z=3.4986 m   elapsed 350.0 s   retries 0
+circle50   36.0/100 s   Z=3.5986 m   elapsed 359.8 s   retries 0
+circle50   37.0/100 s   Z=3.6986 m   elapsed 369.8 s   retries 0
+circle50   38.0/100 s   Z=3.7986 m   elapsed 379.6 s   retries 0
+circle50   39.0/100 s   Z=3.8986 m   elapsed 389.5 s   retries 0
+circle50   40.0/100 s   Z=3.9986 m   elapsed 399.4 s   retries 0
+circle50   41.0/100 s   Z=4.0986 m   elapsed 409.3 s   retries 0
+circle50   42.0/100 s   Z=4.1987 m   elapsed 419.2 s   retries 0
+circle50   43.0/100 s   Z=4.2987 m   elapsed 429.1 s   retries 0
+circle50   44.0/100 s   Z=4.3987 m   elapsed 439.0 s   retries 0
+circle50   45.0/100 s   Z=4.4987 m   elapsed 448.9 s   retries 0
+circle50   46.0/100 s   Z=4.5987 m   elapsed 458.8 s   retries 0
+circle50   47.0/100 s   Z=4.6987 m   elapsed 468.7 s   retries 0
+circle50   48.0/100 s   Z=4.7987 m   elapsed 478.6 s   retries 0
+circle50   49.0/100 s   Z=4.8987 m   elapsed 488.5 s   retries 0
+circle50   50.0/100 s   Z=4.9987 m   elapsed 498.3 s   retries 0
+circle50   51.0/100 s   Z=5.0987 m   elapsed 508.2 s   retries 0
+circle50   52.0/100 s   Z=5.1987 m   elapsed 518.1 s   retries 0
+circle50   53.0/100 s   Z=5.2987 m   elapsed 528.0 s   retries 0
+circle50   54.0/100 s   Z=5.3987 m   elapsed 537.9 s   retries 0
+circle50   55.0/100 s   Z=5.4987 m   elapsed 547.8 s   retries 0
+circle50   56.0/100 s   Z=5.5987 m   elapsed 557.7 s   retries 0
+circle50   57.0/100 s   Z=5.6987 m   elapsed 567.6 s   retries 0
+circle50   58.0/100 s   Z=5.7987 m   elapsed 577.5 s   retries 0
+circle50   59.0/100 s   Z=5.8987 m   elapsed 587.4 s   retries 0
+circle50   60.0/100 s   Z=5.9987 m   elapsed 597.2 s   retries 0
+circle50   61.0/100 s   Z=6.0988 m   elapsed 607.1 s   retries 0
+circle50   62.0/100 s   Z=6.1988 m   elapsed 617.0 s   retries 0
+circle50   63.0/100 s   Z=6.2988 m   elapsed 626.9 s   retries 0
+circle50   64.0/100 s   Z=6.3988 m   elapsed 636.8 s   retries 0
+circle50   65.0/100 s   Z=6.4988 m   elapsed 646.7 s   retries 0
+circle50   66.0/100 s   Z=6.5988 m   elapsed 656.5 s   retries 0
+circle50   67.0/100 s   Z=6.6988 m   elapsed 666.4 s   retries 0
+circle50   68.0/100 s   Z=6.7988 m   elapsed 676.3 s   retries 0
+circle50   69.0/100 s   Z=6.8988 m   elapsed 686.2 s   retries 0
+circle50   70.0/100 s   Z=6.9988 m   elapsed 696.1 s   retries 0
+circle50   71.0/100 s   Z=7.0988 m   elapsed 706.0 s   retries 0
+circle50   72.0/100 s   Z=7.1988 m   elapsed 715.9 s   retries 0
+circle50   73.0/100 s   Z=7.2988 m   elapsed 725.8 s   retries 0
+circle50   74.0/100 s   Z=7.3988 m   elapsed 735.7 s   retries 0
+circle50   75.0/100 s   Z=7.4988 m   elapsed 745.5 s   retries 0
+circle50   76.0/100 s   Z=7.5988 m   elapsed 755.4 s   retries 0
+circle50   77.0/100 s   Z=7.6988 m   elapsed 765.3 s   retries 0
+circle50   78.0/100 s   Z=7.7988 m   elapsed 775.2 s   retries 0
+circle50   79.0/100 s   Z=7.8988 m   elapsed 785.1 s   retries 0
+circle50   80.0/100 s   Z=7.9988 m   elapsed 795.0 s   retries 0
+circle50   81.0/100 s   Z=8.0988 m   elapsed 804.9 s   retries 0
+circle50   82.0/100 s   Z=8.1988 m   elapsed 814.8 s   retries 0
+circle50   83.0/100 s   Z=8.2988 m   elapsed 824.7 s   retries 0
+circle50   84.0/100 s   Z=8.3988 m   elapsed 834.6 s   retries 0
+circle50   85.0/100 s   Z=8.4988 m   elapsed 844.5 s   retries 0
+circle50   86.0/100 s   Z=8.5988 m   elapsed 854.4 s   retries 0
+circle50   87.0/100 s   Z=8.6988 m   elapsed 864.2 s   retries 0
+circle50   88.0/100 s   Z=8.7988 m   elapsed 874.1 s   retries 0
+circle50   89.0/100 s   Z=8.8989 m   elapsed 884.0 s   retries 0
+circle50   90.0/100 s   Z=8.9989 m   elapsed 893.9 s   retries 0
+circle50   91.0/100 s   Z=9.0989 m   elapsed 903.8 s   retries 0
+circle50   92.0/100 s   Z=9.1989 m   elapsed 913.7 s   retries 0
+circle50   93.0/100 s   Z=9.2989 m   elapsed 923.5 s   retries 0
+circle50   94.0/100 s   Z=9.3989 m   elapsed 933.4 s   retries 0
+circle50   95.0/100 s   Z=9.4989 m   elapsed 943.3 s   retries 0
+circle50   96.0/100 s   Z=9.5989 m   elapsed 953.2 s   retries 0
+circle50   97.0/100 s   Z=9.6989 m   elapsed 963.0 s   retries 0
+circle50   98.0/100 s   Z=9.7989 m   elapsed 972.9 s   retries 0
+circle50   99.0/100 s   Z=9.8989 m   elapsed 982.8 s   retries 0
+circle50   100.0/100 s   Z=9.9989 m   elapsed 992.7 s   retries 0
+Verified: circle50 7.283063041541027e-14
+2026-12-15 21:01:45.830127 Starting case 11
+Starting Nominal noisy ['FSMC-SCFO', 'PID', 'ADRC', 'SMC'] Displayed controller: FSMC-SCFO
+circleNoise   0.1/100 s   Z=0.0139 m   elapsed 5.0 s   retries 0
+circleNoise   1.0/100 s   Z=0.2404 m   elapsed 14.1 s   retries 0
+circleNoise   2.0/100 s   Z=0.2861 m   elapsed 24.1 s   retries 0
+circleNoise   3.0/100 s   Z=0.4114 m   elapsed 34.2 s   retries 0
+circleNoise   4.0/100 s   Z=0.4641 m   elapsed 44.2 s   retries 0
+circleNoise   5.0/100 s   Z=0.5474 m   elapsed 54.3 s   retries 0
+circleNoise   6.0/100 s   Z=0.6689 m   elapsed 64.4 s   retries 0
+circleNoise   7.0/100 s   Z=0.7763 m   elapsed 74.5 s   retries 0
+circleNoise   8.0/100 s   Z=0.8829 m   elapsed 84.6 s   retries 0
+circleNoise   9.0/100 s   Z=0.9460 m   elapsed 94.7 s   retries 0
+circleNoise   10.0/100 s   Z=1.0652 m   elapsed 104.8 s   retries 0
+circleNoise   11.0/100 s   Z=1.1406 m   elapsed 114.9 s   retries 0
+circleNoise   12.0/100 s   Z=1.2450 m   elapsed 125.0 s   retries 0
+circleNoise   13.0/100 s   Z=1.3338 m   elapsed 135.1 s   retries 0
+circleNoise   14.0/100 s   Z=1.4661 m   elapsed 145.2 s   retries 0
+circleNoise   15.0/100 s   Z=1.5707 m   elapsed 155.3 s   retries 0
+circleNoise   16.0/100 s   Z=1.6423 m   elapsed 165.4 s   retries 0
+circleNoise   17.0/100 s   Z=1.7737 m   elapsed 175.5 s   retries 0
+circleNoise   18.0/100 s   Z=1.8452 m   elapsed 185.6 s   retries 0
+circleNoise   19.0/100 s   Z=1.9003 m   elapsed 195.7 s   retries 0
+circleNoise   20.0/100 s   Z=2.0595 m   elapsed 205.8 s   retries 0
+circleNoise   21.0/100 s   Z=2.0931 m   elapsed 215.9 s   retries 0
+circleNoise   22.0/100 s   Z=2.2372 m   elapsed 226.0 s   retries 0
+circleNoise   23.0/100 s   Z=2.3756 m   elapsed 236.1 s   retries 0
+circleNoise   24.0/100 s   Z=2.4775 m   elapsed 246.2 s   retries 0
+circleNoise   25.0/100 s   Z=2.4662 m   elapsed 256.3 s   retries 0
+circleNoise   26.0/100 s   Z=2.7211 m   elapsed 266.4 s   retries 0
+circleNoise   27.0/100 s   Z=2.7430 m   elapsed 276.5 s   retries 0
+circleNoise   28.0/100 s   Z=2.8834 m   elapsed 286.6 s   retries 0
+circleNoise   29.0/100 s   Z=2.9463 m   elapsed 296.7 s   retries 0
+circleNoise   30.0/100 s   Z=3.0478 m   elapsed 306.8 s   retries 0
+circleNoise   31.0/100 s   Z=3.1650 m   elapsed 316.9 s   retries 0
+circleNoise   32.0/100 s   Z=3.2204 m   elapsed 327.0 s   retries 0
+circleNoise   33.0/100 s   Z=3.3487 m   elapsed 337.1 s   retries 0
+circleNoise   34.0/100 s   Z=3.4328 m   elapsed 347.2 s   retries 0
+circleNoise   35.0/100 s   Z=3.5757 m   elapsed 357.3 s   retries 0
+circleNoise   36.0/100 s   Z=3.5811 m   elapsed 367.4 s   retries 0
+circleNoise   37.0/100 s   Z=3.7241 m   elapsed 377.5 s   retries 0
+circleNoise   38.0/100 s   Z=3.8504 m   elapsed 387.6 s   retries 0
+circleNoise   39.0/100 s   Z=3.9450 m   elapsed 397.7 s   retries 0
+circleNoise   40.0/100 s   Z=4.0255 m   elapsed 407.8 s   retries 0
+circleNoise   41.0/100 s   Z=4.1031 m   elapsed 417.9 s   retries 0
+circleNoise   42.0/100 s   Z=4.2417 m   elapsed 428.0 s   retries 0
+circleNoise   43.0/100 s   Z=4.3123 m   elapsed 438.1 s   retries 0
+circleNoise   44.0/100 s   Z=4.5092 m   elapsed 448.2 s   retries 0
+circleNoise   45.0/100 s   Z=4.4845 m   elapsed 458.3 s   retries 0
+circleNoise   46.0/100 s   Z=4.6660 m   elapsed 468.4 s   retries 0
+circleNoise   47.0/100 s   Z=4.7986 m   elapsed 478.4 s   retries 0
+circleNoise   48.0/100 s   Z=4.8568 m   elapsed 488.5 s   retries 0
+circleNoise   49.0/100 s   Z=4.9660 m   elapsed 498.6 s   retries 0
+circleNoise   50.0/100 s   Z=5.0087 m   elapsed 508.8 s   retries 0
+circleNoise   51.0/100 s   Z=5.1318 m   elapsed 518.8 s   retries 0
+circleNoise   52.0/100 s   Z=5.2526 m   elapsed 528.9 s   retries 0
+circleNoise   53.0/100 s   Z=5.4244 m   elapsed 539.0 s   retries 0
+circleNoise   54.0/100 s   Z=5.4454 m   elapsed 549.1 s   retries 0
+circleNoise   55.0/100 s   Z=5.5310 m   elapsed 559.2 s   retries 0
+circleNoise   56.0/100 s   Z=5.6556 m   elapsed 569.3 s   retries 0
+circleNoise   57.0/100 s   Z=5.6841 m   elapsed 579.4 s   retries 0
+circleNoise   58.0/100 s   Z=5.8582 m   elapsed 589.5 s   retries 0
+circleNoise   59.0/100 s   Z=5.9381 m   elapsed 599.6 s   retries 0
+circleNoise   60.0/100 s   Z=5.9588 m   elapsed 609.7 s   retries 0
+circleNoise   61.0/100 s   Z=6.0849 m   elapsed 619.8 s   retries 0
+circleNoise   62.0/100 s   Z=6.3823 m   elapsed 629.9 s   retries 0
+circleNoise   63.0/100 s   Z=6.2732 m   elapsed 640.0 s   retries 0
+circleNoise   64.0/100 s   Z=6.4066 m   elapsed 650.1 s   retries 0
+circleNoise   65.0/100 s   Z=6.5648 m   elapsed 660.2 s   retries 0
+circleNoise   66.0/100 s   Z=6.6033 m   elapsed 670.3 s   retries 0
+circleNoise   67.0/100 s   Z=6.7526 m   elapsed 680.4 s   retries 0
+circleNoise   68.0/100 s   Z=6.9229 m   elapsed 690.5 s   retries 0
+circleNoise   69.0/100 s   Z=6.8244 m   elapsed 700.5 s   retries 0
+circleNoise   70.0/100 s   Z=7.0733 m   elapsed 710.7 s   retries 0
+circleNoise   71.0/100 s   Z=7.1296 m   elapsed 720.8 s   retries 0
+circleNoise   72.0/100 s   Z=7.2351 m   elapsed 730.8 s   retries 0
+circleNoise   73.0/100 s   Z=7.2965 m   elapsed 741.0 s   retries 0
+circleNoise   74.0/100 s   Z=7.4485 m   elapsed 751.0 s   retries 0
+circleNoise   75.0/100 s   Z=7.5058 m   elapsed 761.1 s   retries 0
+circleNoise   76.0/100 s   Z=7.6465 m   elapsed 771.2 s   retries 0
+circleNoise   77.0/100 s   Z=7.7587 m   elapsed 781.3 s   retries 0
+circleNoise   78.0/100 s   Z=7.8185 m   elapsed 791.4 s   retries 0
+circleNoise   79.0/100 s   Z=7.9321 m   elapsed 801.5 s   retries 0
+circleNoise   80.0/100 s   Z=8.0221 m   elapsed 811.6 s   retries 0
+circleNoise   81.0/100 s   Z=8.1614 m   elapsed 821.7 s   retries 0
+circleNoise   82.0/100 s   Z=8.2662 m   elapsed 831.8 s   retries 0
+circleNoise   83.0/100 s   Z=8.3050 m   elapsed 841.9 s   retries 0
+circleNoise   84.0/100 s   Z=8.4137 m   elapsed 852.0 s   retries 0
+circleNoise   85.0/100 s   Z=8.5562 m   elapsed 862.1 s   retries 0
+circleNoise   86.0/100 s   Z=8.6158 m   elapsed 872.2 s   retries 0
+circleNoise   87.0/100 s   Z=8.7906 m   elapsed 882.3 s   retries 0
+circleNoise   88.0/100 s   Z=8.8323 m   elapsed 892.4 s   retries 0
+circleNoise   89.0/100 s   Z=8.8704 m   elapsed 902.5 s   retries 0
+circleNoise   90.0/100 s   Z=9.1241 m   elapsed 912.6 s   retries 0
+circleNoise   91.0/100 s   Z=9.0478 m   elapsed 922.7 s   retries 0
+circleNoise   92.0/100 s   Z=9.2498 m   elapsed 932.8 s   retries 0
+circleNoise   93.0/100 s   Z=9.4125 m   elapsed 942.9 s   retries 0
+circleNoise   94.0/100 s   Z=9.3877 m   elapsed 953.0 s   retries 0
+circleNoise   95.0/100 s   Z=9.5897 m   elapsed 963.1 s   retries 0
+circleNoise   96.0/100 s   Z=9.6127 m   elapsed 973.2 s   retries 0
+circleNoise   97.0/100 s   Z=9.7039 m   elapsed 983.3 s   retries 0
+circleNoise   98.0/100 s   Z=9.7585 m   elapsed 993.4 s   retries 0
+circleNoise   99.0/100 s   Z=9.9851 m   elapsed 1003.5 s   retries 0
+circleNoise   100.0/100 s   Z=9.9981 m   elapsed 1013.6 s   retries 0
+Verified: circleNoise 5.3290705182007514e-14
+2026-12-15 21:18:45.246083 Starting case 12
+Starting 50% perturbation noisy ['FSMC-SCFO', 'PID', 'ADRC', 'SMC'] Displayed controller: FSMC-SCFO
+circleNoise50   0.1/100 s   Z=0.0150 m   elapsed 5.0 s   retries 0
+circleNoise50   1.0/100 s   Z=0.2410 m   elapsed 14.1 s   retries 0
+circleNoise50   2.0/100 s   Z=0.2856 m   elapsed 24.2 s   retries 0
+circleNoise50   3.0/100 s   Z=0.4125 m   elapsed 34.3 s   retries 0
+circleNoise50   4.0/100 s   Z=0.4640 m   elapsed 44.3 s   retries 0
+circleNoise50   5.0/100 s   Z=0.5487 m   elapsed 54.4 s   retries 0
+circleNoise50   6.0/100 s   Z=0.6691 m   elapsed 64.5 s   retries 0
+circleNoise50   7.0/100 s   Z=0.7775 m   elapsed 74.6 s   retries 0
+circleNoise50   8.0/100 s   Z=0.8830 m   elapsed 84.7 s   retries 0
+circleNoise50   9.0/100 s   Z=0.9469 m   elapsed 94.8 s   retries 0
+circleNoise50   10.0/100 s   Z=1.0657 m   elapsed 104.9 s   retries 0
+circleNoise50   11.0/100 s   Z=1.1404 m   elapsed 115.0 s   retries 0
+circleNoise50   12.0/100 s   Z=1.2469 m   elapsed 125.1 s   retries 0
+circleNoise50   13.0/100 s   Z=1.3339 m   elapsed 135.2 s   retries 0
+circleNoise50   14.0/100 s   Z=1.4679 m   elapsed 145.3 s   retries 0
+circleNoise50   15.0/100 s   Z=1.5700 m   elapsed 155.4 s   retries 0
+circleNoise50   16.0/100 s   Z=1.6434 m   elapsed 165.5 s   retries 0
+circleNoise50   17.0/100 s   Z=1.7735 m   elapsed 175.6 s   retries 0
+circleNoise50   18.0/100 s   Z=1.8445 m   elapsed 185.7 s   retries 0
+circleNoise50   19.0/100 s   Z=1.9022 m   elapsed 195.8 s   retries 0
+circleNoise50   20.0/100 s   Z=2.0585 m   elapsed 205.9 s   retries 0
+circleNoise50   21.0/100 s   Z=2.0953 m   elapsed 216.0 s   retries 0
+circleNoise50   22.0/100 s   Z=2.2365 m   elapsed 226.0 s   retries 0
+circleNoise50   23.0/100 s   Z=2.3763 m   elapsed 236.1 s   retries 0
+circleNoise50   24.0/100 s   Z=2.4795 m   elapsed 246.2 s   retries 0
+circleNoise50   25.0/100 s   Z=2.4660 m   elapsed 256.3 s   retries 0
+circleNoise50   26.0/100 s   Z=2.7219 m   elapsed 266.4 s   retries 0
+circleNoise50   27.0/100 s   Z=2.7435 m   elapsed 276.5 s   retries 0
+circleNoise50   28.0/100 s   Z=2.8834 m   elapsed 286.6 s   retries 0
+circleNoise50   29.0/100 s   Z=2.9475 m   elapsed 296.7 s   retries 0
+circleNoise50   30.0/100 s   Z=3.0482 m   elapsed 306.8 s   retries 0
+circleNoise50   31.0/100 s   Z=3.1661 m   elapsed 316.9 s   retries 0
+circleNoise50   32.0/100 s   Z=3.2213 m   elapsed 327.0 s   retries 0
+circleNoise50   33.0/100 s   Z=3.3477 m   elapsed 337.1 s   retries 0
+circleNoise50   34.0/100 s   Z=3.4338 m   elapsed 347.1 s   retries 0
+circleNoise50   35.0/100 s   Z=3.5762 m   elapsed 357.2 s   retries 0
+circleNoise50   36.0/100 s   Z=3.5807 m   elapsed 367.3 s   retries 0
+circleNoise50   37.0/100 s   Z=3.7243 m   elapsed 377.4 s   retries 0
+circleNoise50   38.0/100 s   Z=3.8515 m   elapsed 387.5 s   retries 0
+circleNoise50   39.0/100 s   Z=3.9467 m   elapsed 397.6 s   retries 0
+circleNoise50   40.0/100 s   Z=4.0259 m   elapsed 407.7 s   retries 0
+circleNoise50   41.0/100 s   Z=4.1029 m   elapsed 417.8 s   retries 0
+circleNoise50   42.0/100 s   Z=4.2438 m   elapsed 427.8 s   retries 0
+circleNoise50   43.0/100 s   Z=4.3117 m   elapsed 438.0 s   retries 0
+circleNoise50   44.0/100 s   Z=4.5096 m   elapsed 448.0 s   retries 0
+circleNoise50   45.0/100 s   Z=4.4850 m   elapsed 458.1 s   retries 0
+circleNoise50   46.0/100 s   Z=4.6671 m   elapsed 468.2 s   retries 0
+circleNoise50   47.0/100 s   Z=4.7992 m   elapsed 478.3 s   retries 0
+circleNoise50   48.0/100 s   Z=4.8568 m   elapsed 488.4 s   retries 0
+circleNoise50   49.0/100 s   Z=4.9657 m   elapsed 498.5 s   retries 0
+circleNoise50   50.0/100 s   Z=5.0112 m   elapsed 508.6 s   retries 0
+circleNoise50   51.0/100 s   Z=5.1312 m   elapsed 518.7 s   retries 0
+circleNoise50   52.0/100 s   Z=5.2549 m   elapsed 528.8 s   retries 0
+circleNoise50   53.0/100 s   Z=5.4258 m   elapsed 538.9 s   retries 0
+circleNoise50   54.0/100 s   Z=5.4450 m   elapsed 549.0 s   retries 0
+circleNoise50   55.0/100 s   Z=5.5321 m   elapsed 559.1 s   retries 0
+circleNoise50   56.0/100 s   Z=5.6577 m   elapsed 569.2 s   retries 0
+circleNoise50   57.0/100 s   Z=5.6842 m   elapsed 579.3 s   retries 0
+circleNoise50   58.0/100 s   Z=5.8578 m   elapsed 589.4 s   retries 0
+circleNoise50   59.0/100 s   Z=5.9381 m   elapsed 599.5 s   retries 0
+circleNoise50   60.0/100 s   Z=5.9625 m   elapsed 609.5 s   retries 0
+circleNoise50   61.0/100 s   Z=6.0845 m   elapsed 619.6 s   retries 0
+circleNoise50   62.0/100 s   Z=6.3842 m   elapsed 629.8 s   retries 0
+circleNoise50   63.0/100 s   Z=6.2725 m   elapsed 639.8 s   retries 0
+circleNoise50   64.0/100 s   Z=6.4065 m   elapsed 649.9 s   retries 0
+circleNoise50   65.0/100 s   Z=6.5675 m   elapsed 660.0 s   retries 0
+circleNoise50   66.0/100 s   Z=6.6021 m   elapsed 670.1 s   retries 0
+circleNoise50   67.0/100 s   Z=6.7534 m   elapsed 680.2 s   retries 0
+circleNoise50   68.0/100 s   Z=6.9227 m   elapsed 690.3 s   retries 0
+circleNoise50   69.0/100 s   Z=6.8238 m   elapsed 700.4 s   retries 0
+circleNoise50   70.0/100 s   Z=7.0751 m   elapsed 710.5 s   retries 0
+circleNoise50   71.0/100 s   Z=7.1288 m   elapsed 720.6 s   retries 0
+circleNoise50   72.0/100 s   Z=7.2359 m   elapsed 730.7 s   retries 0
+circleNoise50   73.0/100 s   Z=7.2965 m   elapsed 740.8 s   retries 0
+circleNoise50   74.0/100 s   Z=7.4490 m   elapsed 750.9 s   retries 0
+circleNoise50   75.0/100 s   Z=7.5064 m   elapsed 761.0 s   retries 0
+circleNoise50   76.0/100 s   Z=7.6479 m   elapsed 771.0 s   retries 0
+circleNoise50   77.0/100 s   Z=7.7575 m   elapsed 781.1 s   retries 0
+circleNoise50   78.0/100 s   Z=7.8194 m   elapsed 791.2 s   retries 0
+circleNoise50   79.0/100 s   Z=7.9331 m   elapsed 801.3 s   retries 0
+circleNoise50   80.0/100 s   Z=8.0229 m   elapsed 811.4 s   retries 0
+circleNoise50   81.0/100 s   Z=8.1623 m   elapsed 821.5 s   retries 0
+circleNoise50   82.0/100 s   Z=8.2659 m   elapsed 831.6 s   retries 0
+circleNoise50   83.0/100 s   Z=8.3060 m   elapsed 841.7 s   retries 0
+circleNoise50   84.0/100 s   Z=8.4147 m   elapsed 851.8 s   retries 0
+circleNoise50   85.0/100 s   Z=8.5561 m   elapsed 861.9 s   retries 0
+circleNoise50   86.0/100 s   Z=8.6159 m   elapsed 872.0 s   retries 0
+circleNoise50   87.0/100 s   Z=8.7909 m   elapsed 882.1 s   retries 0
+circleNoise50   88.0/100 s   Z=8.8330 m   elapsed 892.2 s   retries 0
+circleNoise50   89.0/100 s   Z=8.8712 m   elapsed 902.3 s   retries 0
+circleNoise50   90.0/100 s   Z=9.1249 m   elapsed 912.4 s   retries 0
+circleNoise50   91.0/100 s   Z=9.0478 m   elapsed 922.5 s   retries 0
+circleNoise50   92.0/100 s   Z=9.2507 m   elapsed 932.6 s   retries 0
+circleNoise50   93.0/100 s   Z=9.4129 m   elapsed 942.7 s   retries 0
+circleNoise50   94.0/100 s   Z=9.3872 m   elapsed 952.7 s   retries 0
+circleNoise50   95.0/100 s   Z=9.5905 m   elapsed 962.8 s   retries 0
+circleNoise50   96.0/100 s   Z=9.6134 m   elapsed 972.9 s   retries 0
+circleNoise50   97.0/100 s   Z=9.7038 m   elapsed 983.0 s   retries 0
+circleNoise50   98.0/100 s   Z=9.7594 m   elapsed 993.1 s   retries 0
+circleNoise50   99.0/100 s   Z=9.9858 m   elapsed 1003.2 s   retries 0
+circleNoise50   100.0/100 s   Z=9.9980 m   elapsed 1013.3 s   retries 0
+Verified: circleNoise50 5.684341886080802e-14
+Bench tests passed: [6, 7, 8, 9, 10, 11, 12]
+Verified 7 cases, generated 35 rows. Results: Bench_Batches\20261215_201915_889144\By_Duration

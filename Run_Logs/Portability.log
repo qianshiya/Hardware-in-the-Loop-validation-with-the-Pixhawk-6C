@@ -1,0 +1,48 @@
+3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+toolchain E:\Drone\PX4PSP
+StudyView49.dll loaded
+StudyView410.dll loaded
+installation files verified 148
+serialmodule 3.5 MAVLink E:\Drone\PX4PSP\Python38\Lib\site-packages\pymavlink\mavutil.py
+softwareverify_envCompleted, flight controller not accessed. 
+1 FSMC-SCFO Full duration knots=241 gap=8.882e-16
+2 FSMC-SCFO Full duration knots=241 gap=8.882e-16
+3 FSMC-SCFO Full duration knots=241 gap=8.882e-16
+4 FSMC-SCFO Full duration knots=241 gap=8.882e-16
+5 FSMC-SCFO Full duration knots=241 gap=8.882e-16
+6 FSMC-SCFO Full duration knots=241 gap=8.882e-16
+7 FSMC-SCFO Full duration knots=1201 gap=1.776e-15
+8 FSMC-SCFO Full duration knots=1201 gap=1.776e-15
+9 FSMC-SCFO Full duration knots=1001 gap=1.776e-15
+9 FSMC-SCFO First 12 s knots=121 gap=8.882e-16
+9 PID Full duration knots=1001 gap=1.776e-15
+9 PID First 12 s knots=121 gap=8.882e-16
+9 ADRC Full duration knots=1001 gap=1.776e-15
+9 ADRC First 12 s knots=121 gap=8.882e-16
+9 SMC Full duration knots=1001 gap=1.776e-15
+9 SMC First 12 s knots=121 gap=8.882e-16
+10 FSMC-SCFO Full duration knots=1001 gap=1.776e-15
+10 FSMC-SCFO First 12 s knots=121 gap=8.882e-16
+10 PID Full duration knots=1001 gap=1.776e-15
+10 PID First 12 s knots=121 gap=8.882e-16
+10 ADRC Full duration knots=1001 gap=1.776e-15
+10 ADRC First 12 s knots=121 gap=8.882e-16
+10 SMC Full duration knots=1001 gap=1.776e-15
+10 SMC First 12 s knots=121 gap=8.882e-16
+11 FSMC-SCFO Full duration knots=1001 gap=1.776e-15
+11 FSMC-SCFO First 12 s knots=121 gap=8.882e-16
+11 PID Full duration knots=1001 gap=1.776e-15
+11 PID First 12 s knots=121 gap=8.882e-16
+11 ADRC Full duration knots=1001 gap=1.776e-15
+11 ADRC First 12 s knots=121 gap=8.882e-16
+11 SMC Full duration knots=1001 gap=1.776e-15
+11 SMC First 12 s knots=121 gap=8.882e-16
+12 FSMC-SCFO Full duration knots=1001 gap=1.776e-15
+12 FSMC-SCFO First 12 s knots=121 gap=8.882e-16
+12 PID Full duration knots=1001 gap=1.776e-15
+12 PID First 12 s knots=121 gap=8.882e-16
+12 ADRC Full duration knots=1001 gap=1.776e-15
+12 ADRC First 12 s knots=121 gap=8.882e-16
+12 SMC Full duration knots=1001 gap=1.776e-15
+12 SMC First 12 s knots=121 gap=8.882e-16
+Archive extraction and verification passed. 148

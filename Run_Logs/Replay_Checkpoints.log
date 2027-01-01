@@ -1,0 +1,40 @@
+1 FSMC-SCFO Full duration knots=241 gap=2.22e-16
+2 FSMC-SCFO Full duration knots=241 gap=2.22e-16
+3 FSMC-SCFO Full duration knots=241 gap=0
+4 FSMC-SCFO Full duration knots=241 gap=0
+5 FSMC-SCFO Full duration knots=241 gap=0
+6 FSMC-SCFO Full duration knots=241 gap=0
+7 FSMC-SCFO Full duration knots=1201 gap=0
+8 FSMC-SCFO Full duration knots=1201 gap=0
+9 FSMC-SCFO Full duration knots=1001 gap=0
+9 FSMC-SCFO First 12 s knots=121 gap=0
+9 PID Full duration knots=1001 gap=0
+9 PID First 12 s knots=121 gap=0
+9 ADRC Full duration knots=1001 gap=0
+9 ADRC First 12 s knots=121 gap=0
+9 SMC Full duration knots=1001 gap=0
+9 SMC First 12 s knots=121 gap=0
+10 FSMC-SCFO Full duration knots=1001 gap=0
+10 FSMC-SCFO First 12 s knots=121 gap=0
+10 PID Full duration knots=1001 gap=0
+10 PID First 12 s knots=121 gap=0
+10 ADRC Full duration knots=1001 gap=0
+10 ADRC First 12 s knots=121 gap=0
+10 SMC Full duration knots=1001 gap=0
+10 SMC First 12 s knots=121 gap=0
+11 FSMC-SCFO Full duration knots=1001 gap=0
+11 FSMC-SCFO First 12 s knots=121 gap=0
+11 PID Full duration knots=1001 gap=0
+11 PID First 12 s knots=121 gap=0
+11 ADRC Full duration knots=1001 gap=0
+11 ADRC First 12 s knots=121 gap=0
+11 SMC Full duration knots=1001 gap=0
+11 SMC First 12 s knots=121 gap=0
+12 FSMC-SCFO Full duration knots=1001 gap=0
+12 FSMC-SCFO First 12 s knots=121 gap=0
+12 PID Full duration knots=1001 gap=0
+12 PID First 12 s knots=121 gap=0
+12 ADRC Full duration knots=1001 gap=0
+12 ADRC First 12 s knots=121 gap=0
+12 SMC Full duration knots=1001 gap=0
+12 SMC First 12 s knots=121 gap=0

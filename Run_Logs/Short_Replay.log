@@ -1,0 +1,15 @@
+Read-only replay: Portable\Bundled_Runs Circle_Nominal FSMC-SCFO speed 1.0
+RflySim3D  0.0 / 12.0 s
+RflySim3D  1.0 / 12.0 s
+RflySim3D  2.0 / 12.0 s
+RflySim3D  3.0 / 12.0 s
+RflySim3D  4.0 / 12.0 s
+RflySim3D  5.0 / 12.0 s
+RflySim3D  6.0 / 12.0 s
+RflySim3D  7.0 / 12.0 s
+RflySim3D  8.0 / 12.0 s
+RflySim3D  9.0 / 12.0 s
+RflySim3D  10.0 / 12.0 s
+RflySim3D  11.0 / 12.0 s
+RflySim3D  12.0 / 12.0 s
+sent=721 wall=12.0004s mean=59.998Hz p95=16.968ms max=17.568ms knot_error=0m
