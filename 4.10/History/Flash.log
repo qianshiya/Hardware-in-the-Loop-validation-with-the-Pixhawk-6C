@@ -1,0 +1,81 @@
+SHA256 23fa3183bf0d99ed100d68eec728f176bc2cb5a9689a6a9a5fabc268c102dc5d
+reboot ACK COMMAND_ACK {command : 246, result : 0, progress : 0, result_param2 : 0, target_system : 252, target_component : 0}
+USB VID:PID=3162:0053 SER=4B003D001051333230323637 LOCATION=1-4
+bootloader COM7 56 5 1966080
+sn: [device ID withheld]
+chip: 20036450
+family: b'STM32H743/753'
+revision: b'V'
+flash: 1966080 bytes
+Windowed mode: False
+
+
+Erase  : [                    ] 0.0%
+Erase  : [                    ] 3.4%
+Erase  : [=                   ] 6.8%
+Erase  : [==                  ] 10.2%
+Erase  : [==                  ] 13.6%
+Erase  : [===                 ] 17.1%
+Erase  : [====                ] 20.4%
+Erase  : [====                ] 23.8%
+Erase  : [=====               ] 27.2%
+Erase  : [======              ] 30.6%
+Erase  : [======              ] 34.0%
+Erase  : [=======             ] 37.4%
+Erase  : [========            ] 40.8%
+Erase  : [========            ] 44.2%
+Erase  : [=========           ] 47.6%
+Erase  : [==========          ] 50.9%
+Erase  : [==========          ] 54.3%
+Erase  : [===========         ] 57.7%
+Erase  : [============        ] 61.1%
+Erase  : [============        ] 64.5%
+Erase  : [=============       ] 67.9%
+Erase  : [==============      ] 71.3%
+Erase  : [==============      ] 74.8%
+Erase  : [===============     ] 78.2%
+Erase  : [================    ] 81.6%
+Erase  : [================    ] 84.9%
+Erase  : [=================   ] 88.3%
+Erase  : [==================  ] 91.7%
+Erase  : [=================== ] 95.1%
+Erase  : [=================== ] 98.5%
+Erase  : [====================] 100.0%
+
+Program: [                    ] 0.0%
+Program: [                    ] 3.3%
+Program: [=                   ] 6.7%
+Program: [==                  ] 10.0%
+Program: [==                  ] 13.4%
+Program: [===                 ] 16.7%
+Program: [====                ] 20.1%
+Program: [====                ] 23.4%
+Program: [=====               ] 26.8%
+Program: [======              ] 30.1%
+Program: [======              ] 33.5%
+Program: [=======             ] 36.8%
+Program: [========            ] 40.2%
+Program: [========            ] 43.5%
+Program: [=========           ] 46.9%
+Program: [==========          ] 50.2%
+Program: [==========          ] 53.6%
+Program: [===========         ] 56.9%
+Program: [============        ] 60.3%
+Program: [============        ] 63.6%
+Program: [=============       ] 67.0%
+Program: [==============      ] 70.3%
+Program: [==============      ] 73.7%
+Program: [===============     ] 77.0%
+Program: [================    ] 80.4%
+Program: [================    ] 83.7%
+Program: [=================   ] 87.1%
+Program: [==================  ] 90.4%
+Program: [==================  ] 93.7%
+Program: [=================== ] 97.1%
+Program: [====================] 100.0%
+
+Verify : [                    ] 1.0%
+Verify : [====================] 100.0%
+Rebooting. Elapsed Time 31.020
+
+FLASH VERIFIED

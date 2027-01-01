@@ -1,0 +1,19 @@
+Each trace.csv row covers one 0.1 s block for one controller. The order is FSMC-SCFO, PID, ADRC, SMC.
+seq ranges from 0 to 999. time_s is the end time. mode is the menu number minus one.
+x, y, z give the CopterSim endpoint in meters, positive up. px, py, pz are board predictions.
+vx, vy, vz are RK4-weighted block mean velocities in m/s. Multiply by 0.1 and accumulate to verify positions.
+roll, pitch, yaw are endpoint angles in radians. thrust is the block mean command in newtons. It drives the rotor-speed visualization.
+sum2 and sum1 accumulate squared norms and norms of 1,000 three-axis measurement errors. maximum is their largest norm.
+first is the initial measured error norm. first_true2 and sum_true2 give the initial squared error and sum of squares for the model position before measurement noise.
+final and final_true2 apply only at 100 s. They hold the final measured norm and final squared model error, respectively.
+board_us and retries are repeated on four rows per frame. Count each once.
+wall_s measures elapsed time to the current block. result.json also includes the final wait.
+
+Recalculation
+Process each controller separately. Blocks include the left endpoint and exclude the right. At 12 s use first from block 121. At 100 s use final.
+N = T * 10000 + 1. RMSE = sqrt((sum(sum2) + endpoint^2) / N).
+MAE = (sum(sum1) + endpoint) / N. SteadyMAE uses the last round(N * 0.1) samples.
+ISE and IAE apply trapezoidal endpoint weights. RMSE_integral = sqrt(ISE / T) and MAE_integral = IAE / T.
+model_RMSE excludes direct measurement noise. Noise still affects control.
+The aggregates support full-resolution scores. They cannot reconstruct every internal state at 0.1 ms.
+Bench endpoint plots use the 0.1 s feedback. Archived comparison plots use MAT samples. Archived measurements were never fed to the board.
